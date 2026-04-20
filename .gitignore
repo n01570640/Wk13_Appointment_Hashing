@@ -1,0 +1,19 @@
+/build/
+# Eclipse-specific
+.project
+.classpath
+.settings/
+.metadata/
+
+# Build output
+build/
+bin/
+target/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IntelliJ (just in case)
+.idea/
+*.iml
